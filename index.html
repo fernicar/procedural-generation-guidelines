@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procedural Generation Guidelines & Interactive Demos</title>
+  <meta name="description" content="Everything worth knowing about procedural generation: techniques, content types, real game case studies, and 80+ interactive demos.">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased selection:bg-indigo-500 selection:text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Hero Section -->
+    <header class="text-center mb-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-sm font-medium mb-4 border border-indigo-500/20">
+        <span>Procedural Generation Guidelines</span>
+        <span>•</span>
+        <span>Reference & Demos</span>
+      </div>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6">
+        Everything Worth Knowing About <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Procedural Generation</span>
+      </h1>
+      <p class="max-w-3xl mx-auto text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
+        Techniques, content types, how real games generate their content, and interactive demos to learn from while you read.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="README.md" target="_blank" class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition shadow-lg shadow-indigo-600/30 flex items-center gap-2">
+          <span>Read Full Guidelines (README)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+        <a href="demos/README.md" target="_blank" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold transition border border-slate-700">
+          Demos Index
+        </a>
+        <a href="RULES.md" target="_blank" class="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold transition border border-slate-700">
+          Rules Registry
+        </a>
+      </div>
+    </header>
+
+    <!-- Navigation Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+      <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 backdrop-blur">
+        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold text-xl mb-4 border border-indigo-500/20">🧠</div>
+        <h2 class="text-xl font-bold text-white mb-2">Foundations & Techniques</h2>
+        <p class="text-slate-400 text-sm mb-4">Taxonomy, randomness, noise functions, cellular automata, constraint solving (WFC), grammars, simulation, and ML.</p>
+        <ul class="space-y-2 text-sm text-indigo-400">
+          <li><a href="general/taxonomy.md" target="_blank" class="hover:underline">→ Taxonomy of PCG</a></li>
+          <li><a href="general/noise.md" target="_blank" class="hover:underline">→ Noise Functions (Perlin, Simplex)</a></li>
+          <li><a href="general/cellular-automata.md" target="_blank" class="hover:underline">→ Cellular Automata & Caves</a></li>
+          <li><a href="general/constraint-solving.md" target="_blank" class="hover:underline">→ Constraint Solving & WFC</a></li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 backdrop-blur">
+        <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center font-bold text-xl mb-4 border border-purple-500/20">🗺️</div>
+        <h2 class="text-xl font-bold text-white mb-2">Content Types & Layers</h2>
+        <p class="text-slate-400 text-sm mb-4">Terrain, caves, dungeons, space galaxies, cities, ecosystems, items, quests, dialogue, music, and animation.</p>
+        <ul class="space-y-2 text-sm text-purple-400">
+          <li><a href="specific/terrain/README.md" target="_blank" class="hover:underline">→ Terrain & Maps</a></li>
+          <li><a href="specific/dungeons/README.md" target="_blank" class="hover:underline">→ Dungeons & Levels</a></li>
+          <li><a href="specific/items/README.md" target="_blank" class="hover:underline">→ Items & Loot Tables</a></li>
+          <li><a href="specific/quests/README.md" target="_blank" class="hover:underline">→ Quests & Stories</a></li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 backdrop-blur">
+        <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center font-bold text-xl mb-4 border border-pink-500/20">🎮</div>
+        <h2 class="text-xl font-bold text-white mb-2">Real Game Case Studies</h2>
+        <p class="text-slate-400 text-sm mb-4">Step-by-step breakdowns of how top games generate worlds, levels, and systems with cited developer sources.</p>
+        <ul class="space-y-2 text-sm text-pink-400">
+          <li><a href="examples/minecraft/README.md" target="_blank" class="hover:underline">→ Minecraft Overworld & Caves</a></li>
+          <li><a href="examples/spelunky/README.md" target="_blank" class="hover:underline">→ Spelunky Grid Generation</a></li>
+          <li><a href="examples/left-4-dead/README.md" target="_blank" class="hover:underline">→ Left 4 Dead AI Director</a></li>
+          <li><a href="examples/families.md" target="_blank" class="hover:underline">→ Families of Games</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Interactive Demos Section -->
+    <section>
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-8 gap-4">
+        <div>
+          <h2 class="text-2xl font-bold text-white">Interactive Demos</h2>
+          <p class="text-slate-400 text-sm">Explore live interactive simulations and visualizations from the <a href="demos/README.md" target="_blank" class="text-indigo-400 hover:underline">demos directory</a>.</p>
+        </div>
+        <div class="w-full sm:w-72">
+          <input type="text" id="demoSearch" placeholder="Search demos..." class="w-full px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-sm">
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="demosGrid">
+        <!-- Featured Demos -->
+        <a href="demos/terrain-pipeline.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">A World From One Function</h3>
+          <p class="text-xs text-slate-400 mb-3">Side-view terrain built from one function of position, noise, caves and overhangs.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Terrain Pipeline</span>
+        </a>
+
+        <a href="demos/wave-function-collapse.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">Wave Function Collapse</h3>
+          <p class="text-xs text-slate-400 mb-3">Simple tiled model: tiles, rules, observation of least uncertain cell, and propagation.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Constraint Solving</span>
+        </a>
+
+        <a href="demos/falling-sand.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">A World Where Every Pixel Falls</h3>
+          <p class="text-xs text-slate-400 mb-3">Falling sand simulation: materials, sand rule, liquids, density, fire, steam and chunks.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Simulation / Noita</span>
+        </a>
+
+        <a href="demos/procedural-walk.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">Legs That Find Their Own Steps</h3>
+          <p class="text-xs text-slate-400 mb-3">Procedural walking: bone chain, FABRIK, joint limits, planted feet and uneven ground.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Animation</span>
+        </a>
+
+        <a href="demos/l4d-director.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">A Director That Paces the Horde</h3>
+          <p class="text-xs text-slate-400 mb-3">Left 4 Dead AI Director: flow distance, wanderers, boss events, and survivor intensity.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Game Systems</span>
+        </a>
+
+        <a href="demos/minecraft-overworld.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">Minecraft Overworld</h3>
+          <p class="text-xs text-slate-400 mb-3">Minecraft overworld generation: climate noises, splines, height offsets and noise caves.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Minecraft</span>
+        </a>
+
+        <a href="demos/economy-agents.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">A Market of Agents</h3>
+          <p class="text-xs text-slate-400 mb-3">Emergent economy: roles, production rules, agent money, stock, bids, asks and clearing house.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Economies</span>
+        </a>
+
+        <a href="demos/board-games.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">Board Games Judged by Playing</h3>
+          <p class="text-xs text-slate-400 mb-3">New board games evaluated and evolved by playing themselves against each other.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Game Design</span>
+        </a>
+
+        <a href="demos/cellular-automata.html" target="_blank" class="demo-card bg-slate-900/60 hover:bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-xl p-5 transition group">
+          <h3 class="font-semibold text-white group-hover:text-indigo-400 transition mb-1">Caves from Cellular Automata</h3>
+          <p class="text-xs text-slate-400 mb-3">Random fill, 4-5 rule, flood fill regions, keeping or connecting caves.</p>
+          <span class="inline-block text-xs font-medium text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md">Caves</span>
+        </a>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="demos/README.md" target="_blank" class="inline-flex items-center gap-2 text-indigo-400 hover:text-indigo-300 font-medium">
+          <span>Browse all 84 interactive demos in the demos catalog</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-20 pt-8 border-t border-slate-800/80 text-center text-slate-500 text-sm">
+      <p>Procedural Generation Guidelines • Reference-first guide for procedural content generation.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Simple demo search filter
+    const searchInput = document.getElementById('demoSearch');
+    const demoCards = document.querySelectorAll('.demo-card');
+
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase();
+      demoCards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        if (text.includes(query)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
